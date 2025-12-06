@@ -1,0 +1,21 @@
+device: 'cpu'
+resume_checkpoint: 'None'
+checkpoint_dir: 'checkpoints'
+
+learning_rate: 0.00005
+epsilon: 1.0
+epsilon_min: 0.05
+epsilon_reduce: 0.005
+epsilon_reduce_freq: 200
+memory_size: 20000
+train_freq: 4
+batch_size: 128
+discount_rate: 0.99
+update_model_ast_freq: 1000
+mode: 'ddqn'
+save_freq: 10
+num_epoch: 100
+
+data_name: 'Data/Stocks/googl.us.txt'
+start_date: '2010-01-01'
+split_date: '2016-01-01'
